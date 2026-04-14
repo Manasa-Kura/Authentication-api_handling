@@ -16,7 +16,10 @@ export class Login {
     password: ''
   };
 
-  constructor(private http: HttpClient, private router: Router) {}
+  constructor(
+    private http: HttpClient,
+    private router: Router
+  ) {}
 
   onLogin() {
     this.http.post<any>('https://dummyjson.com/auth/login',

@@ -1,1 +1,7 @@
-<p>dashboard works!</p>
+<h2>Dashboard</h2>
+<div *ngIf="userData as user">
+  <p><b>Username:</b> {{ user.username }}</p>
+  <p><b>Email:</b> {{ user.email }}</p>
+  <p><b>First Name:</b> {{ user.firstName }}</p>
+</div>
+<button (click)="logout()">Logout</button>

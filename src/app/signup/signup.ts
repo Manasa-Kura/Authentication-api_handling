@@ -17,7 +17,10 @@ export class Signup {
     password: ''
   };
 
-  constructor(private auth: Auth, private router: Router) {}
+  constructor(
+    private auth: Auth,
+    private router: Router
+  ) {}
 
   onSignup() {
     this.auth.signup(this.user);
